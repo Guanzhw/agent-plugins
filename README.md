@@ -88,3 +88,7 @@ claude plugin validate --strict .
 Plugin source and marketplace metadata live together in this repository. Add
 new plugins under `plugins/<plugin-name>` and register them in both marketplace
 files when both hosts are supported.
+
+## License
+
+[MITNC-1.0](LICENSE) applies to this repository’s original plugin code and documentation. External packages installed or launched by these plugins retain their own licenses. This change does not revoke permissions granted for previously distributed versions.
